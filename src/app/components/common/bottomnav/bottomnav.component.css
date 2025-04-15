@@ -1,0 +1,16 @@
+.bg-darkBlue {
+    --tw-bg-opacity: 1;
+    background-color: rgb(22 58 94/var(--tw-bg-opacity));
+}
+.bg-darkBlue:hover {
+    --tw-bg-opacity: 1;
+    background-color: rgb(22 58 94/var(--tw-bg-opacity));
+}
+.bg-darkBlue:focus {
+    --tw-bg-opacity: 1;
+    background-color: rgb(22 58 94/var(--tw-bg-opacity));
+}
+.bg-darkBlue:active {
+    --tw-bg-opacity: 1;
+    background-color: rgb(22 58 94/var(--tw-bg-opacity));
+}
